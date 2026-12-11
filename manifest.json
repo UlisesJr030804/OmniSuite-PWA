@@ -1,0 +1,49 @@
+{
+  "id": "./index.html",
+  "name": "OmniSuite - Suite Total De Estudiante Universitario",
+  "short_name": "OmniSuite",
+  "description": "Suite educativa profesional todo en uno: MindMap Voice, SnapChart Studio, SpeedRead RSVP, PlantPulse Lab, ChemLab Pro y PhishGuard Audit.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "lang": "es",
+  "categories": ["education", "productivity", "utilities"],
+  "shortcuts": [
+    {
+      "name": "MindMap Voice",
+      "short_name": "MindMap",
+      "url": "./index.html#mindmap",
+      "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "SnapChart Studio",
+      "short_name": "SnapChart",
+      "url": "./index.html#snapchart",
+      "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "ChemLab Pro",
+      "short_name": "ChemLab",
+      "url": "./index.html#chemlab",
+      "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }]
+    }
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

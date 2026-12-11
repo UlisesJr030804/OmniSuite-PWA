@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="OmniSuite Enterprise: Suite Total de Estudiante Universitario. 6 herramientas científicas y de productividad 100% offline, sin límites y lista para Android APK.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="OmniSuite">
+  <title>OmniSuite · Suite Total De Estudiante Universitario</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-512.png">
+  <meta name="theme-color" content="#0b1120">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-brand">
+      <button id="brand-logo-btn" class="brand-btn" type="button" title="Ir al inicio">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <h1>OmniSuite <span class="brand-sub">Universitario</span></h1>
+      </button>
+      <span id="offline-badge" class="badge-online" role="status" aria-live="polite">● Online</span>
+    </div>
+
+    <div class="topbar-actions">
+      <button id="btn-cmd" class="secondary icon-btn" type="button" title="Buscador rápido (Ctrl+K)" aria-label="Abrir buscador rápido">
+        <span>⌘ Buscar</span>
+      </button>
+      <button id="btn-theme" class="secondary icon-btn" type="button" title="Cambiar tema claro/oscuro" aria-label="Cambiar tema">🌓</button>
+      <button id="btn-install" class="hidden" type="button">⬇ Instalar App</button>
+      <button id="btn-home" class="hidden" type="button">← Menú</button>
+    </div>
+  </header>
+
+  <main id="dashboard">
+    <section class="intro" aria-labelledby="welcome-title">
+      <div class="hero-pills">
+        <span class="pill">⚡ 100% Offline-First</span>
+        <span class="pill">🔒 Privacidad Local</span>
+      </div>
+      <h2 id="welcome-title">Tu laboratorio y centro de estudio universitario.</h2>
+      <p>Seis herramientas profesionales de alto rendimiento diseñadas para investigar, analizar datos, estudiar más rápido y proteger tu información sin restricciones.</p>
+
+      <div class="dashboard-toolbar">
+        <div class="search-box-wrap">
+          <label for="dash-filter" class="visually-hidden">Filtrar herramientas</label>
+          <input type="search" id="dash-filter" placeholder="Filtrar herramientas o tareas (ej.: balancear, gráfico, voz, lectura)...">
+        </div>
+        <div class="backup-actions">
+          <button id="btn-backup-export" class="secondary" type="button" title="Exportar todos tus datos guardados en un archivo JSON">💾 Respaldar Todo</button>
+          <label for="btn-backup-import" class="secondary file-btn" title="Restaurar copia de seguridad JSON">📂 Restaurar</label>
+          <input type="file" id="btn-backup-import" accept=".json,application/json" class="hidden">
+        </div>
+      </div>
+    </section>
+
+    <section id="cards-grid" class="grid-menu" aria-label="Herramientas disponibles">
+      <button class="card" type="button" data-app="mindmap" data-keywords="mapa mental voz ideas esquema nodos json">
+        <div class="card-top">
+          <span class="icon">🧠</span>
+          <span class="card-tag">Productividad</span>
+        </div>
+        <h3>MindMap Voice</h3>
+        <p>Mapas mentales interactivos arrastrables con dictado por voz, colores por rama y exportación PNG/JSON.</p>
+      </button>
+
+      <button class="card" type="button" data-app="snapchart" data-keywords="grafico estadistica barras lineas pastel excel csv png">
+        <div class="card-top">
+          <span class="icon">📊</span>
+          <span class="card-tag">Analítica</span>
+        </div>
+        <h3>SnapChart Studio</h3>
+        <p>Motor gráfico de alta resolución con estadísticas automáticas (media, mediana, total), soporte Excel y PNG.</p>
+      </button>
+
+      <button class="card" type="button" data-app="speedread" data-keywords="lectura rapida rsvp estudiar pdf tiempo velocidad">
+        <div class="card-top">
+          <span class="icon">⚡</span>
+          <span class="card-tag">Estudio</span>
+        </div>
+        <h3>SpeedRead RSVP</h3>
+        <p>Entrenador de lectura veloz con punto óptimo ORP, cálculo de tiempo restante y progreso persistente.</p>
+      </button>
+
+      <button class="card" type="button" data-app="plantpulse" data-keywords="plantas camara color clorofila botanica foto">
+        <div class="card-top">
+          <span class="icon">🌱</span>
+          <span class="card-tag">Bio-Visión</span>
+        </div>
+        <h3>PlantPulse Lab</h3>
+        <p>Análisis cromático de muestras botánicas en tiempo real con retícula óptica, espectro RGB e historial.</p>
+      </button>
+
+      <button class="card" type="button" data-app="chemlab" data-keywords="quimica balancear ecuaciones masa molar estequiometria tabla">
+        <div class="card-top">
+          <span class="icon">🧪</span>
+          <span class="card-tag">Ciencias</span>
+        </div>
+        <h3>ChemLab Pro</h3>
+        <p>Balanceador algebraico, calculadora de masa molar, reactivo limitante, % de rendimiento e historial.</p>
+      </button>
+
+      <button class="card" type="button" data-app="phishguard" data-keywords="seguridad enlaces phishing correo contraseñas auditoria">
+        <div class="card-top">
+          <span class="icon">🛡️</span>
+          <span class="card-tag">Ciberseguridad</span>
+        </div>
+        <h3>PhishGuard Audit</h3>
+        <p>Inspector heurístico de enlaces sospechosos, detector de suplantación, generador de claves e informe técnico.</p>
+      </button>
+    </section>
+  </main>
+
+  <section id="app-workspace" class="hidden" tabindex="-1" aria-live="polite" aria-atomic="true"></section>
+
+
+  <dialog id="cmd-dialog" class="cmd-dialog" aria-label="Paleta de comandos rápida">
+    <div class="cmd-box">
+      <input type="search" id="cmd-input" placeholder="Escribe el nombre de una herramienta o acción..." autocomplete="off">
+      <div id="cmd-list" class="cmd-list" role="listbox"></div>
+      <div class="cmd-footer">
+        <span>↑↓ Navegar</span>
+        <span>↵ Abrir</span>
+        <span>Esc Cerrar</span>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    Fran-k S2R · Arquitectura Modular Offline-First · Procesamiento 100% local en tu dispositivo.
+  </footer>
+
+  <script src="./app.js" defer></script>
+  <script src="./modules/mindmap.js" defer></script>
+  <script src="./modules/snapchart.js" defer></script>
+  <script src="./modules/speedread.js" defer></script>
+  <script src="./modules/plantpulse.js" defer></script>
+  <script src="./modules/chemlab.js" defer></script>
+  <script src="./modules/phishguard.js" defer></script>
+</body>
+</html>
